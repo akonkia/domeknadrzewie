@@ -485,6 +485,22 @@
   img: "jesien-listopad-tydzien-47-cwiczenie-uwaznosci-swiatla-w-oknach-bliskosc-47A.png",
   imgB: "jesien-listopad-tydzien-47-cwiczenie-uwaznosci-swiatla-w-oknach-bliskosc-47B.png",
   blog: "/pl/swiatla-w-oknach-cwiczenie-uwaznosci-o-bliskosci/"
+},
+      {
+  id: 48,
+  title: "Niewidzialna troska",
+  theme: "Wdzięczność",
+  season: "Jesień",
+  month: "Listopad",
+  releaseAt: "2026-11-24T00:00:00+01:00",
+  body: "Podczas spaceru zauważ ślady czyjejś troski: ławkę, latarnię, zgrabione liście, drzewo posadzone dawno temu. Ktoś o nie zadbał, choć pewnie nigdy go nie spotkasz. Zatrzymaj się przy jednym z nich i w myślach podziękuj.",
+  reflection: [
+    "Kto dba o mnie, choć tego nie widzę?",
+    "Za co mogę dziś podziękować?"
+  ],
+  img: "jesien-listopad-tydzien-48-cwiczenie-uwaznosci-niewidzialna-troska-wdziecznosc-48A.png",
+  imgB: "jesien-listopad-tydzien-48-cwiczenie-uwaznosci-niewidzialna-troska-wdziecznosc-48B.png",
+  blog: "/pl/niewidzialna-troska-cwiczenie-uwaznosci-o-wdziecznosci/"
 }
 
     ],
@@ -974,6 +990,22 @@
   img: "jesien-listopad-tydzien-47-cwiczenie-uwaznosci-swiatla-w-oknach-bliskosc-47A.png",
   imgB: "autumn-november-week-47-mindfulness-exercise-lit-windows-connection-47Ben.png",
   blog: "/en/lit-windows-a-mindfulness-exercise-in-connection/"
+},
+      {
+  id: 48,
+  title: "Unseen Care",
+  theme: "Gratitude",
+  season: "Autumn",
+  month: "November",
+  releaseAt: "2026-11-24T00:00:00+01:00",
+  body: "As you walk, notice the traces of someone's care: a bench, a streetlamp, raked leaves, a tree planted long ago. Someone looked after them, though you may never meet that person. Pause by one of them and say a silent thank you.",
+  reflection: [
+    "Who cares for me in ways I do not see?",
+    "What can I be grateful for today?"
+  ],
+  img: "jesien-listopad-tydzien-48-cwiczenie-uwaznosci-niewidzialna-troska-wdziecznosc-48A.png",
+  imgB: "autumn-november-week-48-mindfulness-exercise-unseen-care-gratitude-48Ben.png",
+  blog: "/en/unseen-care-a-mindfulness-exercise-in-gratitude/"
 }
 
     ]
