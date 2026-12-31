@@ -469,6 +469,22 @@
   img: "jesien-listopad-tydzien-46-cwiczenie-uwaznosci-wczesny-zmrok-ciemnosc-46A.png",
   imgB: "jesien-listopad-tydzien-46-cwiczenie-uwaznosci-wczesny-zmrok-ciemnosc-46B.png",
   blog: "/pl/wczesny-zmrok-cwiczenie-uwaznosci-o-ciemnosci/"
+},
+      {
+  id: 47,
+  title: "Światła w oknach",
+  theme: "Bliskość",
+  season: "Jesień",
+  month: "Listopad",
+  releaseAt: "2026-11-17T00:00:00+01:00",
+  body: "Wieczorem przejdź ulicą, przy której stoją domy lub bloki. Zauważ zapalone okna: ciepłe światło, roślinę na parapecie, czyjś cień w kuchni. Nie zaglądaj do środka – patrz z daleka, na całą ulicę naraz. Za każdym oknem toczy się czyjeś życie, tak samo zwyczajne jak twoje.",
+  reflection: [
+    "Kto jest mi bliski, nawet gdy nie ma go obok?",
+    "Komu mogę dziś dać znać, że o nim myślę?"
+  ],
+  img: "jesien-listopad-tydzien-47-cwiczenie-uwaznosci-swiatla-w-oknach-bliskosc-47A.png",
+  imgB: "jesien-listopad-tydzien-47-cwiczenie-uwaznosci-swiatla-w-oknach-bliskosc-47B.png",
+  blog: "/pl/swiatla-w-oknach-cwiczenie-uwaznosci-o-bliskosci/"
 }
 
     ],
@@ -942,6 +958,22 @@
   img: "jesien-listopad-tydzien-46-cwiczenie-uwaznosci-wczesny-zmrok-ciemnosc-46A.png",
   imgB: "autumn-november-week-46-mindfulness-exercise-early-dusk-darkness-46Ben.png",
   blog: "/en/early-dusk-a-mindfulness-exercise-in-darkness/"
+},
+      {
+  id: 47,
+  title: "Lit Windows",
+  theme: "Connection",
+  season: "Autumn",
+  month: "November",
+  releaseAt: "2026-11-17T00:00:00+01:00",
+  body: "In the evening, walk along a street lined with houses or flats. Notice the lit windows: warm light, a plant on a sill, a shadow in a kitchen. Do not look inside – watch the whole street from a distance. Behind every window someone's life goes on, as ordinary as yours.",
+  reflection: [
+    "Who is close to me, even when far away?",
+    "Who could I tell today that I think of them?"
+  ],
+  img: "jesien-listopad-tydzien-47-cwiczenie-uwaznosci-swiatla-w-oknach-bliskosc-47A.png",
+  imgB: "autumn-november-week-47-mindfulness-exercise-lit-windows-connection-47Ben.png",
+  blog: "/en/lit-windows-a-mindfulness-exercise-in-connection/"
 }
 
     ]
