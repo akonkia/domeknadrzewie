@@ -549,6 +549,22 @@
   img: "zima-grudzien-tydzien-51-cwiczenie-uwaznosci-najdluzsza-noc-nadzieja-51A.png",
   imgB: "zima-grudzien-tydzien-51-cwiczenie-uwaznosci-najdluzsza-noc-nadzieja-51B.png",
   blog: "/pl/najdluzsza-noc-cwiczenie-uwaznosci-o-nadziei/"
+},
+      {
+  id: 52,
+  title: "Krąg roku",
+  theme: "Domknięcie",
+  season: "Zima",
+  month: "Grudzień",
+  releaseAt: "2026-12-22T00:00:00+01:00",
+  body: "Pod koniec roku wyjdź na krótki spacer albo stań przy oknie. Przypomnij sobie po jednej chwili z każdej pory roku – zimy, wiosny, lata i jesieni – coś, co zatrzymało twoją uwagę. Na koniec pomyśl o jednym życzeniu na nadchodzący rok i wypowiedz je w myślach.",
+  reflection: [
+    "Która chwila tego roku zostanie ze mną?",
+    "Czego życzę sobie na kolejny rok?"
+  ],
+  img: "zima-grudzien-tydzien-52-cwiczenie-uwaznosci-krag-roku-domkniecie-52A.png",
+  imgB: "zima-grudzien-tydzien-52-cwiczenie-uwaznosci-krag-roku-domkniecie-52B.png",
+  blog: "/pl/krag-roku-cwiczenie-uwaznosci-o-domknieciu/"
 }
 
     ],
@@ -1102,6 +1118,22 @@
   img: "zima-grudzien-tydzien-51-cwiczenie-uwaznosci-najdluzsza-noc-nadzieja-51A.png",
   imgB: "winter-december-week-51-mindfulness-exercise-the-longest-night-hope-51Ben.png",
   blog: "/en/the-longest-night-a-mindfulness-exercise-in-hope/"
+},
+      {
+  id: 52,
+  title: "The Full Circle",
+  theme: "Closure",
+  season: "Winter",
+  month: "December",
+  releaseAt: "2026-12-22T00:00:00+01:00",
+  body: "At the end of the year, take a short walk or stand by a window. Recall one moment from each season – winter, spring, summer and autumn – something that caught your attention. Finally, think of one wish for the coming year and say it silently to yourself.",
+  reflection: [
+    "Which moment of this year will stay with me?",
+    "What do I wish for myself in the year ahead?"
+  ],
+  img: "zima-grudzien-tydzien-52-cwiczenie-uwaznosci-krag-roku-domkniecie-52A.png",
+  imgB: "winter-december-week-52-mindfulness-exercise-the-full-circle-closure-52Ben.png",
+  blog: "/en/the-full-circle-a-mindfulness-exercise-in-closure/"
 }
 
     ]
