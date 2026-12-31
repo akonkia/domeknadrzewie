@@ -453,6 +453,22 @@
   img: "jesien-listopad-tydzien-45-cwiczenie-uwaznosci-pod-szarym-niebem-akceptacja-45A.png",
   imgB: "jesien-listopad-tydzien-45-cwiczenie-uwaznosci-pod-szarym-niebem-akceptacja-45B.png",
   blog: "/pl/pod-szarym-niebem-cwiczenie-uwaznosci-o-akceptacji/"
+},
+      {
+  id: 46,
+  title: "Wczesny zmrok",
+  theme: "Ciemność",
+  season: "Jesień",
+  month: "Listopad",
+  releaseAt: "2026-11-10T00:00:00+01:00",
+  body: "Wyjdź na krótki spacer po zmroku. Zauważ, jak latarnie i mokry chodnik zmieniają miasto. Potem stań w bezpiecznym miejscu, z dala od ruchu, i oprzyj dłoń o barierkę lub ścianę. Zamknij na chwilę oczy i poczuj, jak ciało samo utrzymuje równowagę.",
+  reflection: [
+    "Co dostrzegam, gdy jest mniej światła?",
+    "Na czym mogę polegać, gdy nie wszystko widzę?"
+  ],
+  img: "jesien-listopad-tydzien-46-cwiczenie-uwaznosci-wczesny-zmrok-ciemnosc-46A.png",
+  imgB: "jesien-listopad-tydzien-46-cwiczenie-uwaznosci-wczesny-zmrok-ciemnosc-46B.png",
+  blog: "/pl/wczesny-zmrok-cwiczenie-uwaznosci-o-ciemnosci/"
 }
 
     ],
@@ -910,6 +926,22 @@
   img: "jesien-listopad-tydzien-45-cwiczenie-uwaznosci-pod-szarym-niebem-akceptacja-45A.png",
   imgB: "autumn-november-week-45-mindfulness-exercise-under-a-grey-sky-acceptance-45Ben.png",
   blog: "/en/under-a-grey-sky-a-mindfulness-exercise-in-acceptance/"
+},
+      {
+  id: 46,
+  title: "Early Dusk",
+  theme: "Darkness",
+  season: "Autumn",
+  month: "November",
+  releaseAt: "2026-11-10T00:00:00+01:00",
+  body: "Take a short walk after dark. Notice how streetlamps and wet pavement change the city. Then stand somewhere safe, away from traffic, and rest a hand on a railing or a wall. Close your eyes for a moment and feel how your body keeps its balance on its own.",
+  reflection: [
+    "What do I notice when there is less light?",
+    "What can I rely on when I cannot see everything?"
+  ],
+  img: "jesien-listopad-tydzien-46-cwiczenie-uwaznosci-wczesny-zmrok-ciemnosc-46A.png",
+  imgB: "autumn-november-week-46-mindfulness-exercise-early-dusk-darkness-46Ben.png",
+  blog: "/en/early-dusk-a-mindfulness-exercise-in-darkness/"
 }
 
     ]
