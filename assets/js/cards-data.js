@@ -533,6 +533,22 @@
   img: "zima-grudzien-tydzien-50-cwiczenie-uwaznosci-lod-na-kaluzy-kruchosc-50A.png",
   imgB: "zima-grudzien-tydzien-50-cwiczenie-uwaznosci-lod-na-kaluzy-kruchosc-50B.png",
   blog: "/pl/lod-na-kaluzy-cwiczenie-uwaznosci-o-kruchosci/"
+},
+      {
+  id: 51,
+  title: "Najdłuższa noc",
+  theme: "Nadzieja",
+  season: "Zima",
+  month: "Grudzień",
+  releaseAt: "2026-12-15T00:00:00+01:00",
+  body: "W tym tygodniu przypada najdłuższa noc w roku. Wieczorem, w domu, zwiń się w kłębek: kolana do klatki piersiowej, ramiona wokół nóg. Zostań tak przez kilka oddechów. Potem powoli się rozwiń – do siadu, potem do stania, aż do pełnej wysokości. Od teraz rok zaczyna się odwracać.",
+  reflection: [
+    "Na co czekam z nadzieją?",
+    "Co we mnie już zaczyna się zmieniać?"
+  ],
+  img: "zima-grudzien-tydzien-51-cwiczenie-uwaznosci-najdluzsza-noc-nadzieja-51A.png",
+  imgB: "zima-grudzien-tydzien-51-cwiczenie-uwaznosci-najdluzsza-noc-nadzieja-51B.png",
+  blog: "/pl/najdluzsza-noc-cwiczenie-uwaznosci-o-nadziei/"
 }
 
     ],
@@ -1070,6 +1086,22 @@
   img: "zima-grudzien-tydzien-50-cwiczenie-uwaznosci-lod-na-kaluzy-kruchosc-50A.png",
   imgB: "winter-december-week-50-mindfulness-exercise-ice-on-a-puddle-fragility-50Ben.png",
   blog: "/en/ice-on-a-puddle-a-mindfulness-exercise-in-fragility/"
+},
+      {
+  id: 51,
+  title: "The Longest Night",
+  theme: "Hope",
+  season: "Winter",
+  month: "December",
+  releaseAt: "2026-12-15T00:00:00+01:00",
+  body: "This week brings the longest night of the year. In the evening, at home, curl up into a small ball: knees to chest, arms around your legs. Stay there for a few breaths. Then slowly unfold – to sitting, then standing, up to your full height. From now on, the year begins to turn.",
+  reflection: [
+    "What am I waiting for with hope?",
+    "What in me is already beginning to change?"
+  ],
+  img: "zima-grudzien-tydzien-51-cwiczenie-uwaznosci-najdluzsza-noc-nadzieja-51A.png",
+  imgB: "winter-december-week-51-mindfulness-exercise-the-longest-night-hope-51Ben.png",
+  blog: "/en/the-longest-night-a-mindfulness-exercise-in-hope/"
 }
 
     ]
