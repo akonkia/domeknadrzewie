@@ -405,6 +405,22 @@
   img: "jesien-pazdziernik-tydzien-42-cwiczenie-uwaznosci-kolory-przemijania-nietrwalosc-42A.png",
   imgB: "jesien-pazdziernik-tydzien-42-cwiczenie-uwaznosci-kolory-przemijania-nietrwalosc-42B.png",
   blog: "/pl/kolory-przemijania-cwiczenie-uwaznosci-o-nietrwalosci/"
+},
+      {
+  id: 43,
+  title: "Pusta ścieżka",
+  theme: "Odosobnienie",
+  season: "Jesień",
+  month: "Październik",
+  releaseAt: "2026-10-20T00:00:00+02:00",
+  body: "Wybierz trasę, którą rzadko chodzą ludzie – boczną uliczkę, cichy skwer, alejkę za blokiem. Gdy wokół nikogo nie ma, zauważ, co zmienia się w tobie. Może rozluźnia się twarz, a myśli zwalniają. Pozwól sobie przez chwilę pobyć tylko ze sobą.",
+  reflection: [
+    "Co odkrywam, gdy wokół robi się pusto?",
+    "Jak czuję się we własnym towarzystwie?"
+  ],
+  img: "jesien-pazdziernik-tydzien-43-cwiczenie-uwaznosci-pusta-sciezka-odosobnienie-43A.png",
+  imgB: "jesien-pazdziernik-tydzien-43-cwiczenie-uwaznosci-pusta-sciezka-odosobnienie-43B.png",
+  blog: "/pl/pusta-sciezka-cwiczenie-uwaznosci-o-odosobnieniu/"
 }
 
     ],
@@ -814,6 +830,22 @@
   img: "jesien-pazdziernik-tydzien-42-cwiczenie-uwaznosci-kolory-przemijania-nietrwalosc-42A.png",
   imgB: "autumn-october-week-42-mindfulness-exercise-the-colours-of-passing-impermanence-42Ben.png",
   blog: "/en/the-colours-of-passing-a-mindfulness-exercise-in-impermanence/"
+},
+      {
+  id: 43,
+  title: "The Empty Path",
+  theme: "Solitude",
+  season: "Autumn",
+  month: "October",
+  releaseAt: "2026-10-20T00:00:00+02:00",
+  body: "Choose a route few people take – a side street, a quiet square, a path behind the buildings. When no one is around, notice what changes in you. Perhaps your face relaxes and your thoughts slow down. Let yourself simply be in your own company for a while.",
+  reflection: [
+    "What do I discover in emptiness?",
+    "How do I feel in my own company?"
+  ],
+  img: "jesien-pazdziernik-tydzien-43-cwiczenie-uwaznosci-pusta-sciezka-odosobnienie-43A.png",
+  imgB: "autumn-october-week-43-mindfulness-exercise-the-empty-path-solitude-43Ben.png",
+  blog: "/en/the-empty-path-a-mindfulness-exercise-in-solitude/"
 }
 
     ]
