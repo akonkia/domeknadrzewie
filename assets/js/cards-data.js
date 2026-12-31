@@ -517,6 +517,22 @@
   img: "zima-grudzien-tydzien-49-cwiczenie-uwaznosci-pierwszy-snieg-zachwyt-49A.png",
   imgB: "zima-grudzien-tydzien-49-cwiczenie-uwaznosci-pierwszy-snieg-zachwyt-49B.png",
   blog: "/pl/pierwszy-snieg-cwiczenie-uwaznosci-o-zachwycie/"
+},
+      {
+  id: 50,
+  title: "Lód na kałuży",
+  theme: "Kruchość",
+  season: "Zima",
+  month: "Grudzień",
+  releaseAt: "2026-12-08T00:00:00+01:00",
+  body: "Poszukaj kałuży pokrytej cienką warstwą lodu. Przyjrzyj się jej wzorom: liniom, pęcherzykom powietrza, uwięzionym liściom. Dotknij lodu delikatnie, opuszkiem palca, i poczuj, jak niewiele trzeba, by pękł. To, co kruche, może być jednocześnie piękne.",
+  reflection: [
+    "Co w moim życiu jest kruche i warte ochrony?",
+    "Jak mogę łagodniej traktować własną kruchość?"
+  ],
+  img: "zima-grudzien-tydzien-50-cwiczenie-uwaznosci-lod-na-kaluzy-kruchosc-50A.png",
+  imgB: "zima-grudzien-tydzien-50-cwiczenie-uwaznosci-lod-na-kaluzy-kruchosc-50B.png",
+  blog: "/pl/lod-na-kaluzy-cwiczenie-uwaznosci-o-kruchosci/"
 }
 
     ],
@@ -1038,6 +1054,22 @@
   img: "zima-grudzien-tydzien-49-cwiczenie-uwaznosci-pierwszy-snieg-zachwyt-49A.png",
   imgB: "winter-december-week-49-mindfulness-exercise-first-snow-wonder-49Ben.png",
   blog: "/en/first-snow-a-mindfulness-exercise-in-wonder/"
+},
+      {
+  id: 50,
+  title: "Ice on a Puddle",
+  theme: "Fragility",
+  season: "Winter",
+  month: "December",
+  releaseAt: "2026-12-08T00:00:00+01:00",
+  body: "Look for a puddle covered with a thin layer of ice. Study its patterns: lines, air bubbles, leaves caught inside. Touch the ice gently with a fingertip and feel how little it would take to break it. Something fragile can also be beautiful.",
+  reflection: [
+    "What in my life is fragile and worth protecting?",
+    "How can I be gentler with what is fragile in me?"
+  ],
+  img: "zima-grudzien-tydzien-50-cwiczenie-uwaznosci-lod-na-kaluzy-kruchosc-50A.png",
+  imgB: "winter-december-week-50-mindfulness-exercise-ice-on-a-puddle-fragility-50Ben.png",
+  blog: "/en/ice-on-a-puddle-a-mindfulness-exercise-in-fragility/"
 }
 
     ]
