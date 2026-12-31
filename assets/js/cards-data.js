@@ -437,6 +437,22 @@
   img: "jesien-pazdziernik-tydzien-44-cwiczenie-uwaznosci-nagie-galezie-prostota-44A.png",
   imgB: "jesien-pazdziernik-tydzien-44-cwiczenie-uwaznosci-nagie-galezie-prostota-44B.png",
   blog: "/pl/nagie-galezie-cwiczenie-uwaznosci-o-prostocie/"
+},
+      {
+  id: 45,
+  title: "Pod szarym niebem",
+  theme: "Akceptacja",
+  season: "Jesień",
+  month: "Listopad",
+  releaseAt: "2026-11-03T00:00:00+01:00",
+  body: "Wyjdź na zewnątrz, nawet jeśli pogoda nie zachęca. Nie czekaj na słońce. Poczuj chłód i wilgoć na twarzy i dłoniach. Zauważ, czy zaciskasz szczękę albo pięści, jakby ciało broniło się przed pogodą. Rozluźnij je i pozwól, by dzień był taki, jaki jest.",
+  reflection: [
+    "Na co czekam, zamiast przyjąć to, co jest?",
+    "Co się zmienia, gdy przestaję się bronić?"
+  ],
+  img: "jesien-listopad-tydzien-45-cwiczenie-uwaznosci-pod-szarym-niebem-akceptacja-45A.png",
+  imgB: "jesien-listopad-tydzien-45-cwiczenie-uwaznosci-pod-szarym-niebem-akceptacja-45B.png",
+  blog: "/pl/pod-szarym-niebem-cwiczenie-uwaznosci-o-akceptacji/"
 }
 
     ],
@@ -878,6 +894,22 @@
   img: "jesien-pazdziernik-tydzien-44-cwiczenie-uwaznosci-nagie-galezie-prostota-44A.png",
   imgB: "autumn-october-week-44-mindfulness-exercise-bare-branches-simplicity-44Ben.png",
   blog: "/en/bare-branches-a-mindfulness-exercise-in-simplicity/"
+},
+      {
+  id: 45,
+  title: "Under a Grey Sky",
+  theme: "Acceptance",
+  season: "Autumn",
+  month: "November",
+  releaseAt: "2026-11-03T00:00:00+01:00",
+  body: "Step outside, even if the weather is not inviting. Do not wait for the sun. Feel the cold and damp on your face and hands. Notice whether you are clenching your jaw or your fists, as if your body were bracing against the weather. Let them soften, and let the day be as it is.",
+  reflection: [
+    "What am I resisting instead of accepting?",
+    "What changes when I stop bracing?"
+  ],
+  img: "jesien-listopad-tydzien-45-cwiczenie-uwaznosci-pod-szarym-niebem-akceptacja-45A.png",
+  imgB: "autumn-november-week-45-mindfulness-exercise-under-a-grey-sky-acceptance-45Ben.png",
+  blog: "/en/under-a-grey-sky-a-mindfulness-exercise-in-acceptance/"
 }
 
     ]
