@@ -421,6 +421,22 @@
   img: "jesien-pazdziernik-tydzien-43-cwiczenie-uwaznosci-pusta-sciezka-odosobnienie-43A.png",
   imgB: "jesien-pazdziernik-tydzien-43-cwiczenie-uwaznosci-pusta-sciezka-odosobnienie-43B.png",
   blog: "/pl/pusta-sciezka-cwiczenie-uwaznosci-o-odosobnieniu/"
+},
+      {
+  id: 44,
+  title: "Nagie gałęzie",
+  theme: "Prostota",
+  season: "Jesień",
+  month: "Październik",
+  releaseAt: "2026-10-27T00:00:00+01:00",
+  body: "Znajdź drzewo, które straciło już liście. Przyjrzyj się jego kształtowi: pień, konary, coraz cieńsze gałązki. Stań obok i rozłóż ręce na boki jak gałęzie. Poczuj, jak ciało rozciąga się od stóp po palce dłoni. Potem opuść ręce i postój chwilę bez ruchu, jak drzewo bez liści.",
+  reflection: [
+    "Co mogę uprościć w swoim życiu?",
+    "Co zostaje, gdy odpada to, co zbędne?"
+  ],
+  img: "jesien-pazdziernik-tydzien-44-cwiczenie-uwaznosci-nagie-galezie-prostota-44A.png",
+  imgB: "jesien-pazdziernik-tydzien-44-cwiczenie-uwaznosci-nagie-galezie-prostota-44B.png",
+  blog: "/pl/nagie-galezie-cwiczenie-uwaznosci-o-prostocie/"
 }
 
     ],
@@ -846,6 +862,22 @@
   img: "jesien-pazdziernik-tydzien-43-cwiczenie-uwaznosci-pusta-sciezka-odosobnienie-43A.png",
   imgB: "autumn-october-week-43-mindfulness-exercise-the-empty-path-solitude-43Ben.png",
   blog: "/en/the-empty-path-a-mindfulness-exercise-in-solitude/"
+},
+      {
+  id: 44,
+  title: "Bare Branches",
+  theme: "Simplicity",
+  season: "Autumn",
+  month: "October",
+  releaseAt: "2026-10-27T00:00:00+01:00",
+  body: "Find a tree that has already lost its leaves. Look at its shape: the trunk, the limbs, the ever thinner twigs. Stand beside it and spread your arms out to the sides like branches. Feel your body stretch from your feet to your fingertips. Then lower your arms and stand still for a moment, like a tree without leaves.",
+  reflection: [
+    "What could I simplify in my life?",
+    "What remains when the unnecessary falls away?"
+  ],
+  img: "jesien-pazdziernik-tydzien-44-cwiczenie-uwaznosci-nagie-galezie-prostota-44A.png",
+  imgB: "autumn-october-week-44-mindfulness-exercise-bare-branches-simplicity-44Ben.png",
+  blog: "/en/bare-branches-a-mindfulness-exercise-in-simplicity/"
 }
 
     ]
