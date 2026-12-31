@@ -501,6 +501,22 @@
   img: "jesien-listopad-tydzien-48-cwiczenie-uwaznosci-niewidzialna-troska-wdziecznosc-48A.png",
   imgB: "jesien-listopad-tydzien-48-cwiczenie-uwaznosci-niewidzialna-troska-wdziecznosc-48B.png",
   blog: "/pl/niewidzialna-troska-cwiczenie-uwaznosci-o-wdziecznosci/"
+},
+      {
+  id: 49,
+  title: "Pierwszy śnieg",
+  theme: "Zachwyt",
+  season: "Zima",
+  month: "Grudzień",
+  releaseAt: "2026-12-01T00:00:00+01:00",
+  body: "Gdy spadnie pierwszy śnieg, wyjdź na zewnątrz albo stań przy oknie. Popatrz na płatki: każdy opada inaczej i znika, gdy dotknie ziemi. Patrz tak, jakby to był pierwszy śnieg w twoim życiu. Jeśli śniegu jeszcze nie ma, popatrz na niskie zimowe chmury.",
+  reflection: [
+    "Co jeszcze potrafi mnie zachwycić?",
+    "Na co patrzę co dzień, nie widząc tego naprawdę?"
+  ],
+  img: "zima-grudzien-tydzien-49-cwiczenie-uwaznosci-pierwszy-snieg-zachwyt-49A.png",
+  imgB: "zima-grudzien-tydzien-49-cwiczenie-uwaznosci-pierwszy-snieg-zachwyt-49B.png",
+  blog: "/pl/pierwszy-snieg-cwiczenie-uwaznosci-o-zachwycie/"
 }
 
     ],
@@ -1006,6 +1022,22 @@
   img: "jesien-listopad-tydzien-48-cwiczenie-uwaznosci-niewidzialna-troska-wdziecznosc-48A.png",
   imgB: "autumn-november-week-48-mindfulness-exercise-unseen-care-gratitude-48Ben.png",
   blog: "/en/unseen-care-a-mindfulness-exercise-in-gratitude/"
+},
+      {
+  id: 49,
+  title: "First Snow",
+  theme: "Wonder",
+  season: "Winter",
+  month: "December",
+  releaseAt: "2026-12-01T00:00:00+01:00",
+  body: "When the first snow falls, step outside or stand by a window. Watch the flakes: each one falls differently and vanishes as it touches the ground. Look as if this were the first snow of your life. If there is no snow yet, watch the low winter clouds.",
+  reflection: [
+    "What can still fill me with wonder?",
+    "What do I see every day without really seeing?"
+  ],
+  img: "zima-grudzien-tydzien-49-cwiczenie-uwaznosci-pierwszy-snieg-zachwyt-49A.png",
+  imgB: "winter-december-week-49-mindfulness-exercise-first-snow-wonder-49Ben.png",
+  blog: "/en/first-snow-a-mindfulness-exercise-in-wonder/"
 }
 
     ]
